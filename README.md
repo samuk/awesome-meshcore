@@ -468,7 +468,7 @@ Tools to see what is happening on the mesh.
 | [MeshOMatic](https://map.meshomatic.net/) | Repeater placement and monitoring: LiDAR-based coverage that improves over time from measured signal, plus per-repeater performance tracking. Built for teams. |
 | [Reticulum Network Planner](https://github.com/0xSeren/Reticulum-Network-Planner) | *(Applies to all LoRa.)* See [Utilities](#utilities). |
 | [DEALORA](https://github.com/MarkSlusar/DEALORA) | Genetic-algorithm antenna design tool for LoRa devices including MeshCore and Meshtastic. |
-
+| [Waveshed](https://waveshed.io/simulate) | Free browser RF coverage and line-of-sight planner: terrain viewshed and ITM/Longley-Rice coverage for one or multiple TX computed on WebGPU. Also a [QGIS plugin](https://github.com/gian1312/waveshed-qgis). |
 
 
 ## Guides and Learning
