@@ -340,6 +340,7 @@ Open designs with published files (PCB, BOM, STL or detailed build guide).
 | [Supply Drop BBS](https://supplydrop.meshamerica.com/) 🔒 | — | Rust BBS for Raspberry Pi with MeshCore and Meshtastic bridges and a plugin system for other transports. |
 | [meshcore-bbs](https://github.com/shermozle/meshcore-bbs) ![GitHub Repo stars](https://img.shields.io/github/stars/shermozle/meshcore-bbs?style=social) | — | BBS accessible via direct messages. |
 | [SpamGuard for openHop](https://github.com/flackrat/openhop-spamguard) ![GitHub Repo stars](https://img.shields.io/github/stars/flackrat/openhop-spamguard?style=social) | — | Channel spam filter for openHop Repeater that spots spam campaigns and blocks the repeater they enter through. |
+| [MeshCore Team Telemetry for Home Assistant]([https://github.com/Ratty7198/MeshCore-HA-UI](https://github.com/Hilitec/ha-meshcore-team-telemetry)) ![GitHub Repo stars](https://img.shields.io/github/stars/Hilitec/ha-meshcore-team-telemetry?style=social)<br>![Last updated](https://img.shields.io/github/last-commit/Hilitec/ha-meshcore-team-telemetry?label=last%20updated) | — | Home Assistant custom integration that listens to meshcore_message events from the official MeshCore integration and dynamically creates entities for contacts sending MeshCore Team Edition #TEL: messages. |
 
 ## Self-Hosted Dashboards
 
