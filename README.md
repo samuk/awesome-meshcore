@@ -38,6 +38,7 @@ sensor networks.
 - [Facebook group](https://www.facebook.com/groups/meshcore)
 - [Mastodon](https://mastodon.social/@meshcore)
 - [X](https://x.com/mesh_core) 
+- [YouTube](https://www.youtube.com/@meshcore-official) - 
 
 ## Communites
 
@@ -143,6 +144,8 @@ Open designs with published files (PCB, BOM, STL or detailed build guide).
 | [MeshCore-TEAM](https://play.google.com/store/apps/details?id=com.meshcore.team) 🔒 | Android client focused on group operations (Play Store build of [MeshCore TEAM](https://github.com/tmacinc/MeshCore-TEAM)). |
 | [meshGO!](https://play.google.com/store/apps/details?id=com.meshcore.meshgo) 🔒 | Android off-grid messaging client. |
 | [MeshMapper](https://play.google.com/store/apps/details?id=net.meshmapper.app) 🔒 | Android coverage mapping and wardriving app. |
+| [meshchōsei](https://github.com/meshchosei/meshchosei) ![GitHub Repo stars](https://img.shields.io/github/stars/meshchosei/meshchosei?style=social) | Open-source Android configurator for MeshCore and ZephCore LoRa repeaters via USB OTG and BLE-OTA remote admin, with ZephCore packet filters, JSON backups and offline maps. |
+| [MeshCore Open](https://github.com/zjs81/meshcore-open/releases) | Android builds of the open-source Flutter client listed under Cross-Platform. |
 
 ### iOS and Apple
 
@@ -179,6 +182,7 @@ Open designs with published files (PCB, BOM, STL or detailed build guide).
 | [MeshConsole](https://github.com/m9wav/MeshConsole) ![GitHub Repo stars](https://img.shields.io/github/stars/m9wav/MeshConsole?style=social) | Web interface and CLI for MeshCore and Meshtastic devices. |
 | [meshcore-web (Vue)](https://github.com/liamcottle/meshcore-web) ![GitHub Repo stars](https://img.shields.io/github/stars/liamcottle/meshcore-web?style=social) | Early Vue web client, superseded by the official app. |
 | [Official web app](https://app.meshcore.io/) 🔒 | Browser build of the official companion app. |
+| [Official web app](https://app.meshcore.nz/) 🔒 | Browser build of the official companion app. |
 
 ### Terminal
 
@@ -454,6 +458,7 @@ Tools to see what is happening on the mesh.
 | [MeshCore Analyzer (CZ)](https://analyzer.meshcore.cz/) | Czech instance with live packet visualisation, node tracking and route analysis. |
 | [MeshcoreNetz.de](https://analyzer.meshcorenetz.de/) | German overview of open-channel messages with observer and hop counts. |
 | [MeshStat](https://meshstat.com/) | Live packet visualisation, node tracking, channel decryption and route analysis. |
+| [MeshCore Analyzer (BR)](https://meshcore.com.br/corescope/) | Portuguese-translated CoreScope instance for the Brazilian network, with live packet map and node tracking. |
 
 ### RF Planning
 
@@ -506,6 +511,8 @@ Tools to see what is happening on the mesh.
 | [MeshCore Observer MQTT bridge docs](https://observer.gessaman.com/docs) | Setting up repeaters to uplink packet data to multiple MQTT brokers. |
 | [MeshMapper Wiki](https://wiki.meshmapper.net/) | Getting started, FAQ and app overview for the MeshMapper wardriving app. |
 | [The MeshCore Map](https://blog.meshcore.io/2026/04/04/meshcore-map) | Official blog post on how the node map works. |
+| [Andy Kirby getting started video](https://www.youtube.com/watch?v=t1qne8uJBAc) | Beginner walkthrough of setting up MeshCore off-grid text messaging. |
+| [Andy Kirby on YouTube](https://www.youtube.com/@andykirby) | Hardware reviews, repeater builds and firmware walkthroughs. |
 
 
 ## Communities
@@ -796,6 +803,7 @@ Tools to see what is happening on the mesh.
 
 - [Mesh Sorocaba](https://www.meshsorocaba.org/) - Portuguese-language guides and community.
 - [MeshCore Brasil Telegram group](https://t.me/meshcorebrasil) - Brazilian community chat.
+- [MeshCore Brasil](https://meshcore.com.br/) - Official Brazilian community site with tools and a repeater directory.
 
 #### Chile
 
