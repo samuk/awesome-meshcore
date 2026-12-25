@@ -468,6 +468,7 @@ Tools to see what is happening on the mesh.
 | [MeshKit](https://meshkit.app/) | Browser site planner with terrain LOS, Fresnel analysis and BLE radio tools. |
 | [MeshOMatic](https://map.meshomatic.net/) | Repeater placement and monitoring: LiDAR-based coverage that improves over time from measured signal, plus per-repeater performance tracking. Built for teams. |
 | [Reticulum Network Planner](https://github.com/0xSeren/Reticulum-Network-Planner) | *(Applies to all LoRa.)* See [Utilities](#utilities). |
+| [ridgehop](https://github.com/Joaquincuevas/ridgehop) | Checks a LoRa link over real terrain (Copernicus GLO-30, Longley-Rice/ITM) with MeshCore and Meshtastic presets, and finds where a repeater would close it. CLI, MCP server, Python library and a [web map](https://ridgehop.org/playground/). |
 | [DEALORA](https://github.com/MarkSlusar/DEALORA) | Genetic-algorithm antenna design tool for LoRa devices including MeshCore and Meshtastic. |
 | [Waveshed](https://waveshed.io/simulate) | Free browser RF coverage and line-of-sight planner: terrain viewshed and ITM/Longley-Rice coverage for one or multiple TX computed on WebGPU. Also a [QGIS plugin](https://github.com/gian1312/waveshed-qgis). |
 
