@@ -479,6 +479,7 @@ Tools to see what is happening on the mesh.
 | [Austin Mesh setup guide](https://www.austinmesh.org/join/meshcore-setup/) | Beginner-friendly local setup. |
 | [Bravo.TAKKE.me MeshCore book](https://bravo.takke.me/books/meshcore) | Traditional Chinese guide: quick start, basic setup, firmware types, how MeshCore differs from Meshtastic. |
 | [DOMCA MeshCore documentation](https://docs.domca.nl/) | Dutch and English documentation, from a first node to protocol, firmware and radio internals. |
+| [Fallback Atlas: Meshtastic vs MeshCore vs Reticulum](https://fallbackatlas.com/mesh-compare/) | Side-by-side comparison of MeshCore, Meshtastic and Reticulum covering routing models, nRF52 vs ESP32 power draw and starter kits. |
 | [J-Rat Techworks repeater guide](https://jrattechworks.com/meshcore-repeater-flashing-guide/) | Flashing and repeater setup. |
 | [Kev's Robots MeshCore course](https://www.kevsrobots.com/learn/meshcore/) | Structured tutorial series from basics to flashing. |
 | [LitBomb's MeshCore FAQ](https://github.com/LitBomb/MeshCore-FAQ) | Community FAQ in English and German. |
