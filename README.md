@@ -166,6 +166,7 @@ Open designs with published files (PCB, BOM, STL or detailed build guide).
 | [MeshCoreQt](https://github.com/zhrkvl/MeshCoreQt) ![GitHub Repo stars](https://img.shields.io/github/stars/zhrkvl/MeshCoreQt?style=social)<br>![GitHub last commit](https://img.shields.io/github/last-commit/zhrkvl/MeshCoreQt) | Qt desktop client. |
 | [QMeshcoreApp](https://github.com/FelixvdDonk/QMeshcoreApp) ![GitHub Repo stars](https://img.shields.io/github/stars/FelixvdDonk/QMeshcoreApp?style=social)<br>![GitHub last commit](https://img.shields.io/github/last-commit/FelixvdDonk/QMeshcoreApp) | Qt6/QML desktop companion with BLE/serial, map and RX log. |
 | [meshcore-bin (AUR)](https://aur.archlinux.org/packages/meshcore-bin) 🔒 | Arch Linux package of the official app. |
+| [meshMessages](https://gitlab.com/limesh.org/meshmessages)<br>[![Last commit](https://img.shields.io/gitlab/last-commit/limesh.org%2Fmeshmessages)](https://gitlab.com/limesh.org/meshmessages/-/commits) | Apple Messages inspired client focusing on a clean and simple UI. |
 
 ### Web
 
